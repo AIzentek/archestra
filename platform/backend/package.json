@@ -19,11 +19,11 @@
   },
   "dependencies": {
     "@prisma/client": "^6.16.2",
-    "ai": "^5.0.57",
+    "ai": "^6.0.92",
     "dotenv": "^17.2.2",
-    "fastify": "^5.6.1",
+    "fastify": "^5.7.3",
     "fastify-type-provider-zod": "^6.0.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "openai": "^5.23.1",
     "uuid": "^13.0.0",
     "zod": "^4.1.11"
